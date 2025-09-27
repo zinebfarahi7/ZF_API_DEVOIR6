@@ -1,0 +1,17 @@
+[
+  {
+    "catwayNumber": 1,
+    "catwayType": "long",
+    "catwayState": "En bon état"
+  },
+  {
+    "catwayNumber": 2,
+    "catwayType": "short",
+    "catwayState": "Réparations nécessaires"
+  },
+  {
+    "catwayNumber": 3,
+    "catwayType": "long",
+    "catwayState": "Disponible"
+  }
+]

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title><%= catway ? "Modifier" : "Ajouter" %> un Catway</title>
+</head>
+<body>
+    <h1><%= catway ? "Modifier" : "Ajouter" %> un Catway</h1>
+
+    <form action="<%= catway ? '/catways/' + catway.catwayNumber + '?_method=PUT' : '/catways' %>" method="POST">
+        
+        <!-- Numéro du catway (non modifiable en édition) -->
+        <label>Numéro :</label>
+        <input type="number" name="catwayNumber" value="<%= catway ? catway.catwayNumber : '' %>" <%= catway ? "readonly" : "" %> required><br><br>
+
+        <!-- Type -->
+        <label>Type :</label>
+        <select name="catwayType" required>
+            <option value="long" <%= catway && catway.catwayType === "long" ? "selected" : "" %>>Long</option>
+            <option value="short" <%= catway && catway.catwayType === "short" ? "selected" : "" %>>Short</option>
+        </select><br><br>
+
+        <!-- État -->
+        <label>État :</label>
+        <input type="text" name="catwayState" value="<%= catway ? catway.catwayState : '' %>" required><br><br>
+
+        <button type="submit"><%= catway ? "Mettre à jour" : "Créer" %></button>
+    </form>
+
+    <br>
+    <a href="/catways/list">⬅ Retour à la liste des catways</a>
+</body>
+</html>

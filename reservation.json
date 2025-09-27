@@ -1,0 +1,16 @@
+[
+  {
+    "catwayNumber": 1,
+    "clientName": "Alice Dupont",
+    "boatName": "Sea Breeze",
+    "startDate": "2025-09-27",
+    "endDate": "2025-09-30"
+  },
+  {
+    "catwayNumber": 2,
+    "clientName": "Bob Martin",
+    "boatName": "Wave Rider",
+    "startDate": "2025-09-28",
+    "endDate": "2025-10-02"
+  }
+]
